@@ -4,9 +4,9 @@
 
 * [嚴譯&部定詞](https://github.com/lyczwy/Yenfuh-Terms)
 * [經考訂的非和製漢語](https://github.com/lyczwy/Modern-Chinese-Terms/blob/master/Non%20Wasei-kango)
-* [兩岸三地名詞異名折中方案](https://github.com/lyczwy/Modern-Chinese-Terms/blob/master/Selected%20by%20Shengweishi)
 * [《官話》書面語](https://github.com/lyczwy/Classical-Chinese/blob/master/Terms%20not%20used%20colloquially)
 
 研究：
 
 * [嚴譯&部定詞推訂](https://github.com/lyczwy/Yenfuh-Terms/blob/master/new)
+* [兩岸三地名詞異名折中方案](https://github.com/lyczwy/Modern-Chinese-Terms/blob/master/Selected%20by%20Shengweishi)
