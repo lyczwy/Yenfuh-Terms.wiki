@@ -8,4 +8,4 @@
 
 研究：
 
-* [嚴譯部定詞推擬](https://github.com/lyczwy/Yenfuh-Terms/blob/master/new)
+* [嚴譯&部定詞推訂](https://github.com/lyczwy/Yenfuh-Terms/blob/master/new)
