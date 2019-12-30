@@ -16,11 +16,12 @@ Kéza語漢文是採用“嚴譯&部定詞”作為漢語詞彙系統的人造�
 
 2、繁體中文（不詳述）
 
-[重訂Kéza語漢字音](https://zhuanlan.zhihu.com/p/73462378)
+* [重訂Kéza語漢字音](https://zhuanlan.zhihu.com/p/73462378)
 
 ## 正字法
 
 1、每個漢字的位置佔一個音節：
 
-Kéza語：fumen→不ㄇㄣ、lamen→主ㄇㄣ、pomen→受ㄇㄣ、zali→毋ㄌㄧ、né→界ㄌㄖ、；
-嚴譯&部定詞：天演(Tanyan)、人羣、塗術、自繇；
+Kéza語：fumen→不ㄇㄣ、lamen→主ㄇㄣ、pomen→受ㄇㄣ、zali→毋ㄌㄧ、nélr→界ㄌㄖ；
+
+嚴譯&部定詞：天演(Tanyan)、人羣(Renchiun)、塗術(Tushu)、自繇(Zyiyo)；
