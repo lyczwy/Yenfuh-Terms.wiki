@@ -29,3 +29,7 @@ Kéza語漢文是採用“嚴譯&部定詞”作為漢語詞彙系統的人造�
 Kéza語：fumen→不ㄇㄣ、lamen→主ㄇㄣ、pomen→受ㄇㄣ、zali→毋ㄌㄧ、nélr→界ㄌㄖ；
 
 嚴譯&部定詞：天演(Tanyan)、人羣(Renchiun)、塗術(Tushu)、自繇(Zyiyo)；
+
+2、每個Kéza語固有詞根對應一個常用漢字：
+
+Kailisina Mapunamen! → 神女種ㄋㄚ時共載ㄇㄣ！
