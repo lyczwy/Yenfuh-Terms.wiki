@@ -26,20 +26,20 @@ Kéza語漢文是採用“嚴譯&部定詞”作為漢語詞彙系統的人造�
 
 1、每個漢字的位置佔一個音節：
 
-Kéza語：fumen→不ㄇㄣ、lamen→主ㄇㄣ、pomen→受ㄇㄣ、zali→毋ㄌㄧ、nélr→界ㄌㄖ；
+* Kéza語：fumen→不ㄇㄣ、lamen→主ㄇㄣ、pomen→受ㄇㄣ、zali→毋ㄌㄧ、nélr→界ㄌㄖ；
 
-嚴譯&部定詞：天演(Tanyan)、人羣(Renchiun)、塗術(Tushu)、自繇(Zyiyo)；
+* 嚴譯&部定詞：天演(Tanyan)、人羣(Renchiun)、塗術(Tushu)、自繇(Zyiyo)；
 
 2、每個Kéza語固有詞根對應一個常用漢字：
 
-Kailisina Mapunamen! → 神女種ㄋㄚ時共載ㄇㄣ！
+* Kailisina Mapunamen! → 神女種ㄋㄚ時共載ㄇㄣ！
 
 3、為了區分清晰可以採用分詞格式：
 
 4、名詞的嚴譯&部定詞可以後加不發音的ㄏ：
 
-中國軍器輸出問題→中國ㄏ軍器輸出ㄏ問題
+* 中國軍器輸出問題→中國ㄏ軍器輸出ㄏ問題
 
 5、凡是後綴一概使用注音符號：
 
-lokat→使行ㄊ、ang'gas→渡美ㄙ、Kéva lishe → 神ㄨㄚ作ㄕㄜ
+* lokat→使行ㄊ、ang'gas→渡美ㄙ、Kéva lishe → 神ㄨㄚ作ㄕㄜ
