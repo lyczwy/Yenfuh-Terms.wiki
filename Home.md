@@ -5,6 +5,7 @@
 * [嚴譯&部定詞](https://github.com/lyczwy/Yenfuh-Terms)
 * [經考訂的非和製漢語](https://github.com/lyczwy/Modern-Chinese-Terms/blob/master/Non%20Wasei-kango)
 * [《官話》書面語](https://github.com/lyczwy/Classical-Chinese/blob/master/Terms%20not%20used%20colloquially)
+* [古漢語、舊譯及同義詞](https://zh.wikiversity.org/wiki/Subject:%E8%8F%AF%E8%A3%BD%E6%96%B0%E6%BC%A2%E8%AA%9E%E5%8F%8A%E4%B8%AD%E6%96%87%E5%9B%BA%E6%9C%89%E8%AA%9E/%E5%85%B6%E4%BB%96%E7%94%A8%E8%A9%9E)
 
 研究：
 
