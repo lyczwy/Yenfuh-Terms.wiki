@@ -11,3 +11,10 @@
 
 * [嚴譯&部定詞推訂](https://github.com/lyczwy/Yenfuh-Terms/blob/master/new)
 * [兩岸三地名詞異名折中方案](https://github.com/lyczwy/Modern-Chinese-Terms/blob/master/Selected%20by%20Shengweishi)
+
+推薦資料：
+
+* [英華字典資料庫](http://mhdb.mh.sinica.edu.tw/dictionary/index.php)
+* [中西醫病名對照大辭典](http://cnwm.nricm.edu.tw/cgi-bin/cnwm/gsweb.cgi?o=dcnwm)
+* [文理本聖經](http://www.godcom.net/old/z/1.htm)
+* [雙語詞彙、學術名詞暨辭書](http://terms.naer.edu.tw/)
