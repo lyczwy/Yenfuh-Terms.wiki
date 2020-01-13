@@ -14,7 +14,7 @@
 
 推薦資料：
 
-* [英華字典資料庫](http://mhdb.mh.sinica.edu.tw/dictionary/index.php)
-* [中西醫病名對照大辭典](http://cnwm.nricm.edu.tw/cgi-bin/cnwm/gsweb.cgi?o=dcnwm)
-* [文理本聖經](http://www.godcom.net/old/z/1.htm)
-* [雙語詞彙、學術名詞暨辭書](http://terms.naer.edu.tw/)
+* [英華字典資料庫（中央研究院近代史研究所）](http://mhdb.mh.sinica.edu.tw/dictionary/index.php)
+* [中西醫病名對照大辭典（國立中國醫藥研究所）](http://cnwm.nricm.edu.tw/cgi-bin/cnwm/gsweb.cgi?o=dcnwm)
+* [文理本聖經（各版漢譯及英文對照）](http://www.godcom.net/old/z/1.htm)
+* [雙語詞彙、學術名詞暨辭書（國家教育研究院）](http://terms.naer.edu.tw/)
