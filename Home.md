@@ -18,3 +18,4 @@
 * [中西醫病名對照大辭典（國立中國醫藥研究所）](http://cnwm.nricm.edu.tw/cgi-bin/cnwm/gsweb.cgi?o=dcnwm)
 * [文理本聖經（各版漢譯及英文對照）](http://www.godcom.net/old/z/1.htm)
 * [雙語詞彙、學術名詞暨辭書（國家教育研究院）](http://terms.naer.edu.tw/)
+* [漢藏梵英佛學術語（林崇安教授，常用&法類）](http://www.ss.ncu.edu.tw/~calin/dictionary.html)
