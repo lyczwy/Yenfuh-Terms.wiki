@@ -19,3 +19,8 @@
 * [文理本聖經（各版漢譯及英文對照）](http://www.godcom.net/old/z/1.htm)
 * [雙語詞彙、學術名詞暨辭書（國家教育研究院）](http://terms.naer.edu.tw/)
 * [漢藏梵英佛學術語（林崇安教授，常用&法類）](http://www.ss.ncu.edu.tw/~calin/dictionary.html)
+
+語音參考：
+
+* [老國音研究（維基學院）](https://zh.wikiversity.org/wiki/Subject:%E8%80%81%E5%9C%8B%E9%9F%B3)
+* 
