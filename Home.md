@@ -23,4 +23,6 @@
 語音參考：
 
 * [老國音研究（維基學院）](https://zh.wikiversity.org/wiki/Subject:%E8%80%81%E5%9C%8B%E9%9F%B3)
-* 
+* [中古音轉換器](http://mkpoli.ri.mk/triungkox/)
+* 中古音查詢
+* 上古音查詢
